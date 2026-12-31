@@ -39,4 +39,3 @@ Send requests with the included client:
 
 ## Academic Note
 Implemented as part of the *Operating Systems* (`02340123`) coursework at the Technion – Israel Institute of Technology.
-~~~~[cite: 13, 14, 15, 16, 17, 18, 19, 20, 21]
